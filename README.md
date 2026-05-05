@@ -1,10 +1,14 @@
+# 📂 Navegación
+  > **🏠 [Proyecto Principal](https://github.com/Blancadum/ComandasSOL)**
+  >
+  > - ✅ [Fase 1](https://github.com/Blancadum/ComandasSOL-fase1)
+  > - ✅ [Fase 2](https://github.com/Blancadum/ComandasSOL-fase2)
+  > - ✅ [Fase 3](https://github.com/Blancadum/ComandasSOL-fase3)
+  > - 🔄 [Fase 4](https://github.com/Blancadum/ComandasSOL-fase4)
+  > -    [Fase 5](https://github.com/Blancadum/ComandasSOL-fase5)
+
 # 🟡 FASE 4: Patrón Data Access Object (DAO)
-- El proyecto completo se encuentra en [GitHub](https://github.com/Blancadum/ComandasSOL) 
-- [Fase 1](https://github.com/Blancadum/ComandasSOL-fase1)
-- [Fase 2](https://github.com/Blancadum/ComandasSOL-fase2)
-- [Fase 3](https://github.com/Blancadum/ComandasSOL-fase3)
-- [Fase 4](https://github.com/Blancadum/ComandasSOL-fase4)
-- [Fase 5](https://github.com/Blancadum/ComandasSOL-fase5)
+
 ## 📚 Objetivo de Esta Fase
 
 Aprender el **patrón DAO** para abstraer el acceso a datos:
