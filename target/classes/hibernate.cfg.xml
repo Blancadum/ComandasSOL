@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- Driver de SQLite -->
+        <property name="hibernate.connection.driver_class">org.sqlite.JDBC</property>
+
+        <!-- URL de conexión a la BD (archivo comandas.db en el directorio del proyecto) -->
+        <property name="hibernate.connection.url">jdbc:sqlite:comandas.db</property>
+
+        <!-- Dialect (tipo de BD que usamos) - H2Dialect es compatible con SQLite -->
+        <property name="hibernate.dialect">org.hibernate.dialect.H2Dialect</property>
+
+        <!-- Crear tablas automáticamente si no existen -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Mostrar SQL generado por Hibernate (útil para aprender) -->
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- Formatear SQL para que sea legible -->
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Clases que Hibernate debe mapear a tablas -->
+        <mapping class="Plato" />
+        <mapping class="DetalleItem" />
+        <mapping class="Pedido" />
+    </session-factory>
+</hibernate-configuration>
